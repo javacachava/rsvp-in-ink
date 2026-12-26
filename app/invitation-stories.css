@@ -1,0 +1,33 @@
+/* Distinct editorial stories for each celebration. Photographs are references. */
+.template-grid .template-art{position:relative;overflow:hidden;isolation:isolate;background-size:cover;background-position:center;box-shadow:0 12px 25px #3d302824;color:#fff!important;border:0;border-radius:0;text-shadow:0 1px 8px #0009}
+.template-grid .template-art:after{content:'';position:absolute;inset:9px;border:1px solid #ffffff9c;pointer-events:none}
+.template-grid .template-art small,.template-grid .template-art i{font:600 8px/1.4 DMSans,sans-serif;letter-spacing:.11em;z-index:1}
+.template-grid .template-art b{font:italic 500 clamp(24px,2.3vw,40px)/.9 Cormorant,serif;z-index:1}
+.template-grid .template-garden{border-radius:46% 46% 0 0}.template-grid .template-rose:after{border:3px double #ffffffbd}.template-grid .template-corporate b{font:600 clamp(16px,1.6vw,24px)/1 DMSans,sans-serif;letter-spacing:-.03em}.template-grid .template-private{border-radius:38% 0 0 0}
+.invitation{max-width:390px;min-height:0;padding:0 0 38px;overflow:hidden;justify-content:flex-start;gap:0}
+.invitation:before{inset:12px;z-index:2;border:1px solid currentColor;opacity:.2}
+.invitation-cover{width:100%;aspect-ratio:5/4;position:relative;overflow:hidden;background:#d8c8b8;flex-shrink:0}
+.invitation .invitation-cover img{width:100%;height:100%;max-height:none;object-fit:cover;margin:0}
+.invitation-cover:after{content:'';position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#1c1814bb);pointer-events:none}
+.invitation-cover-number{position:absolute;bottom:16px;left:20px;z-index:1;color:#fff;font:700 9px DMSans,sans-serif;letter-spacing:.13em;text-shadow:0 1px 4px #000}
+.invitation .invitation-photo-credit{display:block;align-self:flex-end;min-height:0;margin:8px 18px 2px;padding:2px 0;font-size:9px;line-height:1.5;text-decoration:underline;text-underline-offset:3px;opacity:.9}
+.invitation .invitation-kicker{margin:30px 22px 12px;font:700 10px/1.5 DMSans,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.invitation #p-sub{max-width:30ch;margin:0 25px;font-size:13px;line-height:1.6}
+.invitation .ornament{font-size:19px;margin:18px 0 0}
+.invitation h2{max-width:90%;margin:14px auto 25px;font-size:clamp(42px,5vw,66px);font-weight:600;line-height:.94;overflow-wrap:anywhere}
+.invitation #p-date,.invitation #p-location,.invitation #p-note{max-width:32ch;margin:7px 20px;font-size:13px;line-height:1.65}
+.invitation #p-map{margin:12px 20px 20px}.invitation .countdown{margin:24px 20px 0;padding-top:25px;border-top:1px solid currentColor;width:calc(100% - 80px)}
+.invitation #rsvp{margin:28px 20px 0;padding:13px 24px;border:1px solid currentColor;background:transparent;font-weight:700}.invitation .invitation-note{margin:20px 24px 0!important;font-size:10px;line-height:1.5}
+.invitation.linen{background:#f6f0e7}.invitation.linen .invitation-cover{width:calc(100% - 48px);margin-top:24px;aspect-ratio:1;border-radius:48% 48% 2px 2px}
+.invitation.garden{background:#e7ecdf}.invitation.garden .invitation-cover{aspect-ratio:5/4}.invitation.garden .invitation-kicker{letter-spacing:.16em}.invitation.garden h2{font-style:italic}
+.invitation.rose{background:#f4e6e8}.invitation.rose .invitation-cover{width:calc(100% - 58px);margin-top:29px;aspect-ratio:1;border-radius:48% 48% 0 0}.invitation.rose:before{inset:14px;border:3px double currentColor}
+.invitation.graduation{background:#3d3028}.invitation.graduation .invitation-cover{aspect-ratio:1.3}.invitation.graduation h2{font-style:normal;letter-spacing:-.03em}.invitation.graduation .ornament{color:#f2d7a7}
+.invitation.anniversary{background:#f3e7d9}.invitation.anniversary .invitation-cover{width:calc(100% - 40px);margin-top:20px;aspect-ratio:4/3}.invitation.anniversary h2{font-style:italic}
+.invitation.corporate{background:#e1e5dd}.invitation.corporate .invitation-cover{aspect-ratio:1.55}.invitation.corporate h2{font:600 clamp(28px,3.3vw,40px)/1.05 DMSans,sans-serif;letter-spacing:-.04em}.invitation.corporate .ornament{font-size:12px}
+.invitation.private{background:#f0ded1}.invitation.private .invitation-cover{width:calc(100% - 36px);margin-top:18px;aspect-ratio:1.15;border-radius:35% 0 0 0}.invitation.private h2{font-style:italic}
+.guest-experience{max-width:850px}.guest-experience .preview-panel{padding:clamp(18px,5vw,48px)}.guest-experience .invitation{max-width:560px}.guest-experience .invitation-cover{max-height:480px}
+.cover-badge{font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#624936}.event-gallery-grid figcaption{flex-wrap:wrap}
+@media(max-width:767px){.invitation{min-height:0}.guest-experience{padding:20px 0}.guest-experience .preview-panel{border:0;padding:20px 12px}.invitation h2{font-size:clamp(40px,12vw,58px)}.invitation .invitation-kicker{margin-top:25px}}
+.invitation .invitation-story-photo{width:calc(100% - 80px);margin:26px auto 10px}.invitation .invitation-story-photo img{width:100%;max-height:none;aspect-ratio:1.6;object-fit:cover;margin:0}.invitation .invitation-story-photo figcaption{text-align:right}.invitation .invitation-story-photo a{display:inline;min-height:0;font-size:9px;line-height:1.5;text-decoration:underline;text-underline-offset:3px}.invitation.rose .invitation-story-photo img{border-radius:50% 50% 0 0;aspect-ratio:1.3}.invitation.anniversary .invitation-story-photo img{aspect-ratio:1.45}.invitation.corporate .invitation-story-photo img{filter:saturate(.7)}
+.gallery-reference{margin:10px 0 0 14px;min-height:44px;padding:9px 12px;border:1px solid #624936;background:transparent;color:#624936;font-size:11px;font-weight:700}.gallery-reference:disabled{opacity:.5}
+.temporary-clear{min-height:42px;border:1px solid #b5a193;background:transparent;color:#5e4332;padding:8px 12px;font-size:12px;font-weight:700}

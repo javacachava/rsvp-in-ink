@@ -1,0 +1,9 @@
+import assert from 'node:assert/strict';
+import {organizerSchema,emptyOrganizer} from '../lib/organizer-db.ts';
+import {importGuests,exportGuests,parseCsv} from '../lib/guest-csv.ts';
+import {initialWorkspace,workspaceSchema} from '../lib/domain.ts';
+import {randomUUID} from 'node:crypto';
+const added=importGuests('Nombre,Grupo,Acompañantes,Dieta,Mensaje\r\n"Ana, ejemplo",Familia,2,"Sin, nueces","Bienvenida"\r\n',[],randomUUID);assert.equal(added.length,1);assert.equal(added[0].name,'Ana, ejemplo');assert.equal(added[0].diet,'Sin, nueces');assert.equal(added[0].allowed,2);assert.throws(()=>parseCsv('nombre\n"sin cerrar'));assert.throws(()=>importGuests('Nombre,Acompañantes\nAna,11',[],randomUUID));assert.throws(()=>importGuests('Nombre\n" ana, ejemplo "',added,randomUUID));const risky={...added[0],name:'=HYPERLINK("test")'};assert.match(exportGuests([risky],()=>'',()=>'', 'es'),/"'=HYPERLINK\(""test""\)"/);
+const table={id:randomUUID(),name:'Mesa uno',capacity:2},guest={...added[0],tableId:table.id};const over={...emptyOrganizer(),guests:[guest],tables:[table]};assert.equal(organizerSchema.safeParse(over).success,false,'capacity includes allowed companions');table.capacity=3;assert.equal(organizerSchema.safeParse(over).success,true);guest.tableId=randomUUID();assert.equal(organizerSchema.safeParse(over).success,false,'unknown table rejected');
+const legacyGuest={...added[0]};delete legacyGuest.deliveries;delete legacyGuest.checkedInAt;const legacy=organizerSchema.parse({...emptyOrganizer(),guests:[legacyGuest]});assert.deepEqual(legacy.guests[0].deliveries,{food:0,drink:0,cake:0});assert.equal(legacy.guests[0].checkedInAt,null);
+const old=initialWorkspace('es');delete old.drafts[0].archived;assert(workspaceSchema.safeParse(old).success,'existing drafts migrate without losing data');console.log('Organizer domain: strict CSV, safe export, capacity, references and legacy migration');

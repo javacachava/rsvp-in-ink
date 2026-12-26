@@ -1,0 +1,65 @@
+{
+  "name": "rsvp-in-ink-demo",
+  "version": "0.1.0",
+  "description": "Prototipo de invitaciones digitales y organización de eventos, en español e inglés, con editor visual, micrositio por evento, respuestas, pases con QR y exportación, y un diseño de producción con respuestas por token seguro y privacidad por evento.",
+  "homepage": "https://oliverascencio.com/demos/rsvp-in-ink/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/javacachava/rsvp-in-ink.git"
+  },
+  "bugs": {
+    "url": "https://github.com/javacachava/rsvp-in-ink/issues"
+  },
+  "author": "Oliver Ascencio",
+  "license": "UNLICENSED",
+  "keywords": [
+    "invitations",
+    "events",
+    "rsvp",
+    "nextjs",
+    "react",
+    "typescript",
+    "zod",
+    "temporal",
+    "indexeddb",
+    "qr-code",
+    "accessibility",
+    "i18n",
+    "playwright",
+    "prototype",
+    "portfolio"
+  ],
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1 --port 4324",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1 --port 4325",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "node tests/domain.mjs && node tests/organizer-domain.mjs && node tests/colors.mjs && node tests/invitation-art.mjs && node tests/guest-website.mjs && node tests/guest-colors.mjs && node tests/redesign.mjs && node tests/seating-pointer.mjs && node tests/budget.mjs && node tests/site.mjs && node tests/organizer.mjs && node tests/dashboard.mjs && node tests/design.mjs && node tests/gallery.mjs && node tests/concurrency.mjs && node tests/events-management.mjs && node tests/cross-browser.mjs"
+  },
+  "dependencies": {
+    "@js-temporal/polyfill": "0.5.1",
+    "jspdf": "4.2.1",
+    "jsqr": "1.4.0",
+    "lucide-react": "1.85.0",
+    "motion": "14.14.0",
+    "next": "16.4.6",
+    "qrcode": "1.5.4",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.65.1",
+    "@types/node": "24.19.4",
+    "@types/qrcode": "1.5.6",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "eslint": "10.16.0",
+    "eslint-config-next": "16.4.6",
+    "typescript": "5.9.3"
+  }
+}

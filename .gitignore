@@ -1,0 +1,17 @@
+node_modules/
+.next/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+dist/
+.next-*/
+.astro/
+.turbo/
+test-results/
+playwright-report/
+coverage/
+.DS_Store
+*.log
+.wrangler/
+.vercel/
