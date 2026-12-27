@@ -109,7 +109,7 @@ Criterios de salida: los hallazgos críticos están corregidos y las limitacione
 4. ¿Se conserva la demostración estática del prototipo cuando exista el servidor? Conservarla obliga a mantener una capa de repositorio con dos implementaciones.
 5. ¿Habrá un aforo total por evento? Hoy solo existen límites por invitado; un aforo total exigiría un bloqueo sobre el evento ([ADR 0003](adr/0003-datos-consistencia-y-zonas-horarias.md)).
 6. ¿Qué plazo de retención se aplicará a los eventos archivados y a las listas de invitados?
-7. ¿Qué licencia tendrá el código?
+7. ¿Qué licencia tendrá el código? Resuelto el 27 de diciembre de 2026: licencia MIT (archivo `LICENSE`).
 
 ## Definición de terminado de una fase
 

@@ -128,7 +128,7 @@ docs/                Arquitectura, hoja de ruta, ADR, especificación, QA, dise�
 
 ## Licencia y créditos
 
-El código no tiene licencia de reutilización por ahora; se publica para su revisión. Cormorant Garamond y DM Sans se distribuyen con licencia SIL OFL (los textos están en `public/assets/`); Next.js, React, Motion y el resto de dependencias, bajo licencias de código abierto detalladas en [docs/licenses.md](docs/licenses.md).
+El código y los textos propios se publican bajo licencia MIT (véase [LICENSE](LICENSE)). Cormorant Garamond y DM Sans se distribuyen con licencia SIL OFL (los textos están en `public/assets/`); Next.js, React, Motion y el resto de dependencias, bajo licencias de código abierto detalladas en [docs/licenses.md](docs/licenses.md).
 
 Las fotografías de las plantillas son referencias con autoría y enlace en [docs/licenses.md](docs/licenses.md). Se usan como referencia visual de un prototipo y no representan eventos reales.
 
